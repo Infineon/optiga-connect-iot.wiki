@@ -1,5 +1,5 @@
 # Table of Content
-* [What are the eSIM benefits for device manufacturers?](link)
+* [What are the eSIM benefits for device manufacturers?](https://github.com/Infineon/optiga-connect-iot/wiki/FAQ#what-are-the-esim-benefits-for-device-manufacturers)
 * [With OPTIGA™ Connect solution, do I need to buy the product and the connectivity separately? Why not in one package?] 
 * What is the difference between a removable SIM and an eSIM (embedded SIM)?
 * Can the same eUICC product be used in both IoT and consumer products, and can the same RSP system be used for both types of products?
