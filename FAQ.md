@@ -1,12 +1,13 @@
 # Table of Content
 * [What are the eSIM benefits for device manufacturers?](./FAQ#what-are-the-esim-benefits-for-device-manufacturers)
-* [With OPTIGA™ Connect solution, do I need to buy the product and the connectivity separately? Why not in one package?](https://github.com/Infineon/optiga-connect-iot/wiki/FAQ#with-optiga-connect-solution-do-i-need-to-buy-the-product-and-the-connectivity-separately-why-not-in-one-package) 
-* [What is the difference between a removable SIM and an eSIM (embedded SIM)?](https://github.com/Infineon/optiga-connect-iot/wiki/FAQ#)
-* [Can the same eUICC product be used in both IoT and consumer products, and can the same RSP system be used for both types of products?](https://github.com/Infineon/optiga-connect-iot/wiki/FAQ#)
-* [What kind of system is required to provision the eSIM?](https://github.com/Infineon/optiga-connect-iot/wiki/FAQ#)
-* [What is the role of the cellular modem during RSP operation?](https://github.com/Infineon/optiga-connect-iot/wiki/FAQ#)
-* [What is BIP and its role in the context of RSP](https://github.com/Infineon/optiga-connect-iot/wiki/FAQ#)
-* [Are there any specific requirements on the modem that already support uSIM to support eSIM?](https://github.com/Infineon/optiga-connect-iot/wiki/FAQ#)
+* [With OPTIGA™ Connect solution, do I need to buy the product and the connectivity separately? Why not in one package?]
+(./FAQ#with-optiga-connect-solution-do-i-need-to-buy-the-product-and-the-connectivity-separately-why-not-in-one-package) 
+* [What is the difference between a removable SIM and an eSIM (embedded SIM)?](./FAQ#what-is-the-difference-between-a-removable-sim-and-an-esim-embedded-sim)
+* [Can the same eUICC product be used in both IoT and consumer products, and can the same RSP system be used for both types of products?](./FAQ#can-the-same-euicc-product-be-used-in-both-iot-and-consumer-products-and-can-the-same-remote-sim-provisioning-system-be-used-for-both-types-of-product)
+* [What kind of system is required to provision the eSIM?](./FAQ#what-kind-of-system-is-required-to-provision-the-esim
+* [What is the role of the cellular modem during RSP operation?](./FAQ#what-is-the-role-of-the-cellular-modem-during-rsp-operation)
+* [What is BIP and its role in the context of RSP](./FAQ#what-is-bip-and-its-role-in-the-context-of-rsp)
+* [Are there any specific requirements on the modem that already support uSIM to support eSIM?](./FAQ#are-there-any-specific-requirements-on-the-modem-that-already-support-usim-to-support-esim)
 
 ## What are the eSIM benefits for device manufacturers?
 
