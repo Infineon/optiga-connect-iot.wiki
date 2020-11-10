@@ -1,7 +1,6 @@
 # Table of Content
 * [What are the eSIM benefits for device manufacturers?](./FAQ#what-are-the-esim-benefits-for-device-manufacturers)
-* [With OPTIGA™ Connect solution, do I need to buy the product and the connectivity separately? Why not in one package?]
-(./FAQ#with-optiga-connect-solution-do-i-need-to-buy-the-product-and-the-connectivity-separately-why-not-in-one-package) 
+* [With OPTIGA™ Connect solution, do I need to buy the product and the connectivity separately? Why not in one package?](./FAQ#with-optiga-connect-solution-do-i-need-to-buy-the-product-and-the-connectivity-separately-why-not-in-one-package) 
 * [What is the difference between a removable SIM and an eSIM (embedded SIM)?](./FAQ#what-is-the-difference-between-a-removable-sim-and-an-esim-embedded-sim)
 * [Can the same eUICC product be used in both IoT and consumer products, and can the same RSP system be used for both types of products?](./FAQ#can-the-same-euicc-product-be-used-in-both-iot-and-consumer-products-and-can-the-same-remote-sim-provisioning-system-be-used-for-both-types-of-product)
 * [What kind of system is required to provision the eSIM?](./FAQ#what-kind-of-system-is-required-to-provision-the-esim
