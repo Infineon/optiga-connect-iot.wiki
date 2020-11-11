@@ -1,6 +1,9 @@
 # Definition of Terms 
 
-| <div style="white-space:nowrap;">Term</div> | Description                           |
+table.setFixedWidthLayout();
+table.setWidth(WidthType.DXA, 4535);
+
+| <div style="width:1000px">Term</div> | Description                           |
 | ---------------------------- | ------------------------------------- |
 |Actor|An actor is a physical entity (person, company or organisation) that can assume a role in the functional architecture. It is possible for an actor to assume multiple Roles in the same functional architecture.
 |Consumer Device|A Device embedding an eUICC as defined in RSP specifications for Consumer Devices SGP.21 [4] and SGP.22 [5].
