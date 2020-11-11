@@ -1,6 +1,6 @@
 # Abbreviations 
 
-| <div style="width:200px">Abbreviation</div> | Description                           |
+| <div style="width:500px">Abbreviation</div> | Description                           |
 | ---------------------------- | ------------------------------------- |
 |AID|Application Identifier
 |AP| Application Provider
