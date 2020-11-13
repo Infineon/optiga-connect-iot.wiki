@@ -1,12 +1,11 @@
 # Definition of Terms 
 
-|Term <img width=1100/>| Description <img width=600/>                                          
+|Term <img width=1000/>| Description                                           
 | ---------------------------- | ---------------------------------|
 |Actor|An actor is a physical entity (person, company or organisation) that can assume a role in the functional architecture. It is possible for an actor to assume multiple Roles in the same functional architecture.
-|Consumer Device|A Device embedding an eUICC as defined in RSP specifications for Consumer Devices SGP.21 [4] and SGP.22 [5].
+|Consumer Device|A Device embedding an eUICC as defined in RSP specifications for Consumer Devices SGP.21  and SGP.22.
 |Customer|A paying party, legally responsible juridical person or entity.
-|Device|Equipment into which an Embedded UICC and a communication module are inserted during assembly. Examples include: Utility meter, car and camera.
-|Device|User equipment used in conjunction with an eUICC to connect to a mobile network. E.g. a tablet, wearable, smartphone or handset.
+|Device|Equipment into which an eUICC and a communication module are inserted during assembly to connect to a mobile network. E.g. a utility meter, car, camera, tablet, wearable, smartphone or handset.
 |Embedded UICC|A UICC which is not easily accessible or replaceable, is not intended to be removed or replaced in the terminal, and enables the secure changing of Subscriptions.
 |Enabled Profile|The state of a Profile when its files and/or applications (e.g., NAA) are selectable over the UICC-Terminal interface.
 |eUICC|A removable or non-removable UICC which enables the remote and/or local management of Profiles in a secure way. NOTE: The term originates from "embedded UICC".
@@ -20,7 +19,7 @@
 |Generic Test Profile|An eUICC Profile to enable Device testing as defined in 3GPP and other standards as listed in Annex E of this document.
 |Integrated Circuit Card ID|Unique number to identify the Provisioning or Operational Profile in a eUICC. Note: the ICCID throughout this document is used to identify the Profile (Provisioning and Operational Profile)
 |International Mobile Subscriber Identity|Unique identifier administered by regional authorities and allocated to Mobile network Operators to provision within their Network Access Applications to enable Devices to attach to a network and use services.
-|M2M Device| A Device embedding an M2M eUICC as defined in SGP.01 [1] and SGP.02 [2].
+|M2M Device| A Device embedding an M2M eUICC as defined in SGP.01 and SGP.02.
 |Mobile Network Operator|An entity providing access capability and communication services to its Customers through a mobile network infrastructure.
 |Network Access Application|An application residing on a UICC which provides authorisation to access a network. E.g. a USIM application.
 |Network Access Credentials|Data required to authenticate to an ITU E.212 network. This may include data such as Ki/K and IMSI stored within a NAA.
@@ -37,8 +36,7 @@
 |Policy Control Function|A function that defines, updates or removes Policy Rules to implement a Policy.
 |Policy Enforcement Function|A function that executes Policy Rules to implement a Policy.
 |Policy Rule|Defines the atomic action of a Policy and the conditions under which it is executed.
-|Profile|Combination of a file structure, data and applications to be provisioned onto, or present on, an eUICC.
-|Profile| A combination of data and applications to be provisioned on an eUICC for the purpose of providing services.
+|Profile|A combination of a file structure, data and applications to be provisioned onto, or present on, an eUICC for the purpose of providing services.
 |Profile Description|Description of a Profile in a format specific to the MNO; Example formats include Excel table, xml format and plain text.
 |Profile Management|A set of functions related to the transport, downloading, installation and content update of a Profile in a dedicated ISD-P on the eUICC. Download and installation are protected by Profile Installer Credentials shared between the SM-DP and the ISD-P.
 |Profile Metadata| Information pertaining to a Profile used for the purpose of Local Profile Management.
@@ -46,11 +44,7 @@
 |Provisioning|The downloading and installation of a Profile into an eUICC.
 |Provisioning Profile|A Profile containing one or more Network Access Applications, and associated Network Access Credentials which, when installed on an eUICC, enables access to communication network(s), only to provide transport capability for eUICC management and Profile management between the eUICC and an SM-SR.
 |Provisioning Subscription|A special purpose contract, with its associated Provisioning Profile, that enables a machine to machine Device to access a mobile network only for the purpose of management of Operational Profiles on the eUICC.
-|Remote SIM Provisioning|The downloading, installing, enabling, disabling, and deleting of a Profile on an eUICC as defined in GSMA specifications SGP.01 [1], SGP.02 [2], SGP.21 [4], SGP.22 [5]
-|Roles|Roles are representing a logical grouping of functions.
-|Root Certificate|A certificate used to authenticate and authorise the entity that issues EUM Certificates.
-|Security Realm|An element or set of elements within the ecosystem sharing a common level of trust and securely managed by a single administrative authority. No specific level of trust is to be assumed.
-|Platform Management Credentials|Data required within an eUICC so that a secured communication can be set up between an external entity and the eUICC in order to transport, enable, disable and delete Profiles on the eUICC.
+|Remote SIM Provisioning|The downloading, installing, enabling, disabling, and deleting of a Profile on an eUICC as defined in GSMA specifications SGP.01, SGP.02, SGP.21, SGP.22.
 |Roles|Roles are representing a logical grouping of functions.
 |Root Certificate|A certificate used to authenticate and authorise the entity that issues EUM Certificates.
 |Security Realm|An element or set of elements within the ecosystem sharing a common level of trust and securely managed by a single administrative authority. No specific level of trust is to be assumed.
