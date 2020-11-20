@@ -1,10 +1,12 @@
 # What is the EID
 
-EID is the short form of __e__UICC-__ID__ which is the eUICC IDentifier used in the context of Remote Provisioning and Management of the eUICC.<br>
+EID is the short form of eUICC-ID which is the eUICC IDentifier used in the context of Remote Provisioning and Management of the eUICC.<br>
+
 
 ## Specification of the EID
 
-* SGP.02 specifies the eUICC IDentifier (EID) as a 32-digit decimal value based upon ITU-T E.118. The EID begins with the digits '89'. <br>
+* SGP.02 specifies the eUICC IDentifier (EID) as a 32-digit decimal value based upon ITU-T E.118.<br>
+The EID begins with the digits '89'. <br>
 
 * SGP.22 defines the EID by reference to SGP.02.<br>
 
