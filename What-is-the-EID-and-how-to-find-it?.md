@@ -65,17 +65,19 @@ Lets analyze the EID.<b>
 
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/OPTIGA_Connect_IoT/OPTIGA Connect IoT - EID_SGP02_Expl.svg" width="900" title="OPTIGA Connect IoT - EID example">
 
-MII (Major Industry Identifier): 89 = Assigned for Telecommunication purposes<br>
+* MII (Major Industry Identifier): 89 = Assigned for Telecommunication purposes<br>
 MII is defined by ISO/IEC 7812-1<br>
-Country Code: 034 = Spain<br>
+* IIN = 034011
+Valid Soluciones Tecnológicas S.A.U.
+http://valid.com.es
+** Country Code: 034 = Spain<br>
 See Service Publications of ITU. List of Recommendation ITU-T E.164 assigned country codes<br>
 Persistent link: http://handle.itu.int/11.1002/pub/80eefa4f-en<br>
-Issuer Identifier Number: 011<br>
+** Issuer Identifier Number: 011<br>
+
 ITU (International Telecommunication Union) is the central registration Authority for Issuer Identifier Number (IIN), with Major Industry Identifier (MII) 89, for telecommunication purposes.<br>
 The complete list of ITU-registered Issuer Identifier Numbers (IINs) is published periodically as an Annex to the ITU Operational Bulletin (free download https://www.itu.int/pub/T-SP).<br>Persistent link: http://handle.itu.int/11.1002/pub/8144e66e-en<br>
 
-Valid Soluciones Tecnológicas S.A.U.
-http://valid.com.es
 
 
-IIN = 034011 
+ 
