@@ -1,7 +1,7 @@
 # What is the EID
 
 EID is the short form of eUICC-ID which is the eUICC IDentifier used in the context of Remote Provisioning and Management of the eUICC.<br>
-The EID or eUICC-ID is the unique HW identifier of an embedded Universal Integrated Circuit Card (eUICC)<br> 
+Its the unique HW identifier of an embedded Universal Integrated Circuit Card (eUICC)<br> 
 
 ## Specification of the EID
 
@@ -14,7 +14,22 @@ The EID begins with the digits '89'. <br>
 
 ## Definition of the EID
 
+The EID consits of 32 digits<br>
 
+<img src="https://github.com/Infineon/Assets/blob/master/Pictures/OPTIGA_Connect_IoT/OPTIGA Connect IoT - EID_SGP02.svg" width="900" title="OPTIGA Connect IoT - EID (SGP.02)">
+
+It begins with the digits '89' followed by a three-digit country code and a three-digit issuer identifier; the remaining section dedicates 5 digits to platform and OS version information, and 17 free digits, then a pair of check digits. <br>
+
+
+
+The two `Check Digits` are calculated as follows:
+
+1. Replace the two check digits by two digits of 0,
+2. Using the resulting 32 digits as a decimal integer, compute the remainder of that number on division by 97
+3. Subtract the remainder from 98, and use the decimal result for the two check digits,<br>
+If the result is one digit long, its value shall be prefixed by one digit of 0.<br>
+When stored as a byte string, the first digit shall be put into the highest four bits of the first byte<br>
+Annex J provides a description of how the verification of an EID is performed.
 
 ## Where to find the EID
 
