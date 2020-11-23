@@ -1,7 +1,7 @@
 # What is the EID
 
 EID is the short form of eUICC-ID which is the eUICC IDentifier used in the context of Remote SIM Provisioning (RSP) and Management of the eUICC.<br>
-Its the unique HW identifier of an embedded Universal Integrated Circuit Card (eUICC)<br> 
+Its the unique HW identifier of an embedded Universal Integrated Circuit Card (eUICC).<br> 
 
 ## Specification related to the EID
 
@@ -21,17 +21,17 @@ The EID has a data length of 32 digits<br>
 Fig.: OPTIGA Connect IoT - EID (SGP.02)<br>
 
 The EID consists of<br>
-* two digits for the Major Industry Identifier (MII) defined by ISO/IEC 7812-1<br>
+* two digits for the `Major Industry Identifier` (MII) defined by ISO/IEC 7812-1<br>
 followed by a<br>
-* three-digit Country Code published by the ITU in its 'List of Recommendation' ITU-T E.164<br>
+* three-digit `Country Code` published by the ITU in its 'List of Recommendation' ITU-T E.164<br>
 and a<br> 
-* three-digit Issuer Identifier<br>
+* three-digit `Issuer Identifier`<br>
 the remaining section dedicates<br>
-* 5 digits to platform and OS version information<br>
+* 5 digits to `Platform and OS Version` information<br>
 and<br> 
 * 17 free digits<br>
 then a<br> 
-* pair of Check Digits<br>
+* pair of `Check Digits`<br>
 
 The two `Check Digits` are calculated as follows:
 
