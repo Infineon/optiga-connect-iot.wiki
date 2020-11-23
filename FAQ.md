@@ -31,7 +31,7 @@ This would not have been possible by integrating a (fixed) data plan into the pr
 ## What is the difference between a removable SIM and an eSIM (embedded SIM)?
 
 Any kind of device that is connected to a cellular network requires a SIM (Subscriber Identity Module). The SIM is usually provided 
-by the mobile network provider and allows to securely identifying the device towards the network for accessing mobile communication services.<b> 
+by the mobile network provider and allows to securely identifying the device towards the network for accessing mobile communication services.<br> 
 The removable SIM as well as embedded SIM solutions are standardized by 3GPP and ETSI.<br>
 SIM-based cellular connectivity also provides comprehensive security by authenticating devices securely towards their networks, and by encrypting data.
 So far, mainly removable SIM cards have been in use and provided in various form factors up to nanoSIMs. Infineon has been supplying 
