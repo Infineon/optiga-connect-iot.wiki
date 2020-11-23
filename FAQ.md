@@ -25,8 +25,7 @@ Advantages include
 
 Yes, we have made the choice to offer both services separately to avoid stack margins and offer competitive price but also to allow
 our customer to define and contract with Tata the exact connectivity fitting to its use case.<b>
-This would not have been possible 
-by integrating a (fixed) data plan into the product.
+This would not have been possible by integrating a (fixed) data plan into the product.
 
 
 ## What is the difference between a removable SIM and an eSIM (embedded SIM)?
