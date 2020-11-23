@@ -19,9 +19,9 @@ The EID consits of 32 digits<br>
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/OPTIGA_Connect_IoT/OPTIGA Connect IoT - EID_SGP02.svg" width="900" title="OPTIGA Connect IoT - EID (SGP.02)">
 
 The EID consists of with<br>
-* two digits for the Major Industry Identifier MII defined by ISO/IEC 7812-1<br><br>
+* two digits for the Major Industry Identifier MII defined by ISO/IEC 7812-1<br>
 followed by a<br>
-* three-digit Country Code<br>
+* three-digit Country Code see Service Publications of ITU: List of Recommendation ITU-T E.164<br>
 and a<br> 
 * three-digit Issuer Identifier<br>
 the remaining section dedicates<br>
@@ -79,7 +79,6 @@ Lets analyze the EID.<b>
 Valid Soluciones Tecnológicas S.A.U.
 http://valid.com.es
 ** Country Code: 034 = Spain<br>
-See Service Publications of ITU. List of Recommendation ITU-T E.164 assigned country codes<br>
 Persistent link: http://handle.itu.int/11.1002/pub/80eefa4f-en<br>
 ** Issuer Identifier Number: 011<br>
 
