@@ -18,14 +18,18 @@ The EID consits of 32 digits<br>
 
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/OPTIGA_Connect_IoT/OPTIGA Connect IoT - EID_SGP02.svg" width="900" title="OPTIGA Connect IoT - EID (SGP.02)">
 
-The EID begins with<br>
+The EID consists of with<br>
 * two digits for the Major Industry Identifier<br>
 followed by a<br>
-* three-digit country code<br>
+* three-digit Country Code<br>
 and a<br> 
-* three-digit issuer identifier the remaining section dedicates 5 digits to platform and OS version information, and 17 free digits, then a pair of check digits. <br>
-
-
+* three-digit Issuer Identifier<br>
+the remaining section dedicates<br>
+* 5 digits to platform and OS version information<br>
+and<br> 
+* 17 free digits<br>
+then a<br> 
+* pair of check digits<br>
 
 The two `Check Digits` are calculated as follows:
 
