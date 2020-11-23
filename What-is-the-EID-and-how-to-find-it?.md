@@ -29,6 +29,7 @@ The two `Check Digits` are calculated as follows:
 3. Subtract the remainder from 98, and use the decimal result for the two check digits,<br>
 If the result is one digit long, its value shall be prefixed by one digit of 0.<br>
 When stored as a byte string, the first digit shall be put into the highest four bits of the first byte<br>
+
 Annex J provides a description of how the verification of an EID is performed.
 
 ## Where to find the EID
@@ -43,6 +44,8 @@ The EID is stored within the ECASD entity and can be retrieved by the Device at 
 
 ## Example: How to read out EID
 
+### EID Read out
+
 One option to get the EID is to read it electronically by means of Command-APDUs (Application Protocol Data Unit)<br> 
 via the ISO/IEC 7816-UART: 
 ``` markdown
@@ -54,3 +57,25 @@ via the ISO/IEC 7816-UART:
 -> 80 CA 00 5A 12
 <- 5A 10 89 03 40 11 56 00 10 00 00 00 00 00 00 00 01 21 90 00
 ```
+<br>
+
+### EID Interpretation
+
+Lets analyze the EID.<b>
+
+<img src="https://github.com/Infineon/Assets/blob/master/Pictures/OPTIGA_Connect_IoT/OPTIGA Connect IoT - EID_SGP02_Expl.svg" width="900" title="OPTIGA Connect IoT - EID example">
+
+MII (Major Industry Identifier): 89 = Assigned for Telecommunication purposes<br>
+MII is defined by ISO/IEC 7812-1<br>
+Country Code: 034 = Spain<br>
+See Service Publications of ITU. List of Recommendation ITU-T E.164 assigned country codes<br>
+Persistent link: http://handle.itu.int/11.1002/pub/80eefa4f-en<br>
+Issuer Identifier Number: 011<br>
+ITU (International Telecommunication Union) is the central registration Authority for Issuer Identifier Number (IIN), with Major Industry Identifier (MII) 89, for telecommunication purposes.<br>
+The complete list of ITU-registered Issuer Identifier Numbers (IINs) is published periodically as an Annex to the ITU Operational Bulletin (free download https://www.itu.int/pub/T-SP).<br>Persistent link: http://handle.itu.int/11.1002/pub/8144e66e-en<br>
+
+Valid Soluciones Tecnológicas S.A.U.
+http://valid.com.es
+
+
+IIN = 034011 
