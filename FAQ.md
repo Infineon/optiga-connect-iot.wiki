@@ -55,9 +55,9 @@ The same eUICC cannot be used for both types of products.
 
 The eSIM comes with a pre-provisioned default profile that can be used to get a temporary network access to later on download an
 operational profile over the air through a subscription management system. The subscription management system is composed on the one 
-hand side of a Data Preparation server usually owned by the MNO responsible for preparing the eSIM specific profile (with network credentials) 
-and in the other hand a routing server which will inform the eSIM that a profile is ready to be downloaded. The device OEM, System 
-integrator or the MNO owns that latter part.
+hand side of a Data Preparation server (SM-DP) usually owned by the MNO responsible for preparing the eSIM specific profile (with network credentials) 
+and in the other hand a routing server (SM-SR) which will inform the eSIM that a profile is ready to be downloaded. The device OEM, System 
+integrator (SI) or the MNO owns that latter part.
 
 
 ## What is the role of the cellular modem during RSP operation?
