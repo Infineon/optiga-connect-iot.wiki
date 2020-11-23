@@ -18,7 +18,12 @@ The EID consits of 32 digits<br>
 
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/OPTIGA_Connect_IoT/OPTIGA Connect IoT - EID_SGP02.svg" width="900" title="OPTIGA Connect IoT - EID (SGP.02)">
 
-It begins with the digits '89' followed by a three-digit country code and a three-digit issuer identifier; the remaining section dedicates 5 digits to platform and OS version information, and 17 free digits, then a pair of check digits. <br>
+The EID begins with<br>
+* two digits for the Major Industry Identifier<br>
+followed by a<br>
+* three-digit country code<br>
+and a<br> 
+* three-digit issuer identifier the remaining section dedicates 5 digits to platform and OS version information, and 17 free digits, then a pair of check digits. <br>
 
 
 
