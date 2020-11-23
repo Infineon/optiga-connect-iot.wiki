@@ -1,6 +1,6 @@
 # What is the EID
 
-EID is the short form of eUICC-ID which is the eUICC IDentifier used in the context of Remote Provisioning and Management of the eUICC.<br>
+EID is the short form of eUICC-ID which is the eUICC IDentifier used in the context of Remote SIM Provisioning (RSP) and Management of the eUICC.<br>
 Its the unique HW identifier of an embedded Universal Integrated Circuit Card (eUICC)<br> 
 
 ## Specification of the EID
@@ -29,7 +29,7 @@ the remaining section dedicates<br>
 and<br> 
 * 17 free digits<br>
 then a<br> 
-* pair of check digits<br>
+* pair of Check Digits<br>
 
 The two `Check Digits` are calculated as follows:
 
