@@ -1,7 +1,7 @@
 # What is the EID
 
 EID is the short form of eUICC-ID which is the eUICC IDentifier used in the context of Remote Provisioning and Management of the eUICC.<br>
-
+The EID or eUICC-ID is the unique HW identifier of an embedded Universal Integrated Circuit Card (eUICC)<br> 
 
 ## Specification of the EID
 
@@ -18,10 +18,16 @@ The EID begins with the digits '89'. <br>
 
 ## Where to find the EID
 
+* The EID is printed on the eUICC package<br>
+* The EID is stored in the eUICC<br>
+
+The EID is stored within the ECASD and can be retrieved by the Device at any time using the standard GlobalPlatform GET DATA command by targeting the ECASD as specified in GlobalPlatform Card Specification as follows:
+
+* Select the ECASD using the `SELECT` command with the AID value defined in ETSI TS 101 220
+* Send a `GET DATA` command to the ECASD with the Data Object Tag '5A' to retrieve the EID.
 
 ## Example: How to read out EID
 
-The EID or eUICC-ID is the unique identifier of an embedded Universal Integrated Circuit Card (eUICC)<br> 
 One option to get the EID is to read it electronically by means of Command-APDUs (Application Protocol Data Unit)<br> 
 via the ISO/IEC 7816-UART: 
 ``` markdown
