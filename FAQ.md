@@ -24,7 +24,7 @@ Advantages include
 ## With OPTIGA™ Connect solution, do I need to buy the product and the connectivity separately? Why not in one package?
 
 Yes, we have made the choice to offer both services separately to avoid stack margins and offer competitive price but also to allow
-our customer to define and contract with Tata the exact connectivity fitting to its use case.<b>
+our customer to define and contract with Tata the exact connectivity fitting to its use case.<br>
 This would not have been possible by integrating a (fixed) data plan into the product.
 
 
@@ -32,12 +32,12 @@ This would not have been possible by integrating a (fixed) data plan into the pr
 
 Any kind of device that is connected to a cellular network requires a SIM (Subscriber Identity Module). The SIM is usually provided 
 by the mobile network provider and allows to securely identifying the device towards the network for accessing mobile communication services.<b> 
-The removable SIM as well as embedded SIM solutions are standardized by 3GPP and ETSI.<b>
+The removable SIM as well as embedded SIM solutions are standardized by 3GPP and ETSI.<br>
 SIM-based cellular connectivity also provides comprehensive security by authenticating devices securely towards their networks, and by encrypting data.
 So far, mainly removable SIM cards have been in use and provided in various form factors up to nanoSIMs. Infineon has been supplying 
-security chips for these solutions for more than 20 years.<b>
+security chips for these solutions for more than 20 years.<br>
 Compared to them, an embedded SIM is soldered directly on the device and cannot be removed. This provides a number of advantages that will 
-be elaborated further below.<b>
+be elaborated further below.<br>
 With the possibility of embedding the SIM into devices by soldering, new means were necessary which allow switching from one 
 Mobile Network Operator (MNO) to another. This has been addressed by introducing the technology of “Remote SIM Provisioning (RSP)”, which allows 
 changing the MNO subscription securely over-the-air. SIMs that are supporting this technology are called eSIMs. RSP has been specified by the GSMA.   
@@ -47,7 +47,7 @@ changing the MNO subscription securely over-the-air. SIMs that are supporting th
 
 There are two distinct architectures and specifications for the M2M and consumer type of devices. The M2M specification is used 
 for a fleet of devices controlled by a single entity (ex: OEM, Fleet manager, SI) while the consumer eUICC is used when the device user 
-is the one choosing the MNO.<b>
+is the one choosing the MNO.<br>
 The same eUICC cannot be used for both types of products.
 
 
