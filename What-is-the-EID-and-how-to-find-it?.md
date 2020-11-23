@@ -3,7 +3,7 @@
 EID is the short form of eUICC-ID which is the eUICC IDentifier used in the context of Remote SIM Provisioning (RSP) and Management of the eUICC.<br>
 Its the unique HW identifier of an embedded Universal Integrated Circuit Card (eUICC)<br> 
 
-## Specification of the EID
+## Specification related to the EID
 
 * SGP.02 specifies the eUICC IDentifier (EID) as a 32-digit decimal value based upon ITU-T E.118.<br>
 The EID begins with the digits '89'. <br>
@@ -14,14 +14,16 @@ The EID begins with the digits '89'. <br>
 
 ## Definition of the EID
 
-The EID consits of 32 digits<br>
+The EID has a data length of 32 digits<br>
 
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/OPTIGA_Connect_IoT/OPTIGA Connect IoT - EID_SGP02.svg" width="900" title="OPTIGA Connect IoT - EID (SGP.02)">
 
-The EID consists of with<br>
-* two digits for the Major Industry Identifier MII defined by ISO/IEC 7812-1<br>
+Fig.: OPTIGA Connect IoT - EID (SGP.02)<br>
+
+The EID consists of<br>
+* two digits for the Major Industry Identifier (MII) defined by ISO/IEC 7812-1<br>
 followed by a<br>
-* three-digit Country Code see Service Publications of ITU: List of Recommendation ITU-T E.164<br>
+* three-digit Country Code published by the ITU in its 'List of Recommendation' ITU-T E.164<br>
 and a<br> 
 * three-digit Issuer Identifier<br>
 the remaining section dedicates<br>
