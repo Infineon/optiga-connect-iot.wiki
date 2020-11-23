@@ -19,7 +19,7 @@ The EID consits of 32 digits<br>
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/OPTIGA_Connect_IoT/OPTIGA Connect IoT - EID_SGP02.svg" width="900" title="OPTIGA Connect IoT - EID (SGP.02)">
 
 The EID consists of with<br>
-* two digits for the Major Industry Identifier<br>
+* two digits for the Major Industry Identifier MII defined by ISO/IEC 7812-1<br><br>
 followed by a<br>
 * three-digit Country Code<br>
 and a<br> 
@@ -46,7 +46,7 @@ Annex J provides a description of how the verification of an EID is performed.
 * The EID is printed on the eUICC package<br>
 * The EID is stored in the eUICC<br>
 
-The EID is stored within the ECASD entity and can be retrieved by the Device at any time using the standard GlobalPlatform GET DATA command by targeting the ECASD as specified in GlobalPlatform Card Specification as follows:
+The EID is stored within the ECASD entity of the eUICC and can be retrieved by the Device at any time using the standard GlobalPlatform GET DATA command by targeting the ECASD as specified in GlobalPlatform Card Specification as follows:
 
 * Select the ECASD using the `SELECT` command with the AID value defined in ETSI TS 101 220
 * Send a `GET DATA` command to the ECASD with the Data Object Tag '5A' to retrieve the EID.
@@ -75,7 +75,6 @@ Lets analyze the EID.<b>
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/OPTIGA_Connect_IoT/OPTIGA Connect IoT - EID_SGP02_Expl.svg" width="900" title="OPTIGA Connect IoT - EID example">
 
 * MII (Major Industry Identifier): 89 = Assigned for Telecommunication purposes<br>
-MII is defined by ISO/IEC 7812-1<br>
 * IIN = 034011
 Valid Soluciones Tecnológicas S.A.U.
 http://valid.com.es
