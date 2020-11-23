@@ -21,7 +21,7 @@ The EID begins with the digits '89'. <br>
 * The EID is printed on the eUICC package<br>
 * The EID is stored in the eUICC<br>
 
-The EID is stored within the ECASD and can be retrieved by the Device at any time using the standard GlobalPlatform GET DATA command by targeting the ECASD as specified in GlobalPlatform Card Specification as follows:
+The EID is stored within the ECASD entity and can be retrieved by the Device at any time using the standard GlobalPlatform GET DATA command by targeting the ECASD as specified in GlobalPlatform Card Specification as follows:
 
 * Select the ECASD using the `SELECT` command with the AID value defined in ETSI TS 101 220
 * Send a `GET DATA` command to the ECASD with the Data Object Tag '5A' to retrieve the EID.
