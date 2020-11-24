@@ -83,11 +83,9 @@ Lets analyze the EID.<b>
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/OPTIGA_Connect_IoT/OPTIGA Connect IoT - EID_SGP02_Expl.svg" width="900" title="OPTIGA Connect IoT - EID example">
 
 * MII (Major Industry Identifier): 89 = Assigned for Telecommunication purposes<br>
-* IIN = 034011
 * Country Code: 034 = Spain<br>
-* Issuer Identifier Number: 011<br> 
-         Valid Soluciones Tecnológicas S.A.U.
-         http://valid.com.es
+* Issuer Identifier Number: 011 = Valid Soluciones Tecnológicas S.A.U. http://valid.com.es<br>
+*
 
 
  
