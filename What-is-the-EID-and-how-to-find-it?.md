@@ -25,13 +25,15 @@ The EID consists of<br>
 followed by a<br>
 * three-digit `Country Code` published by the ITU in its 'List of Recommendation' ITU-T E.164<br>
 and a<br> 
-* three-digit `Issuer Identifier`<br>
+* three-digit `Issuer Identifier`(IIN). The complete list of ITU-registered IINs is published periodically as an Annex to the ITU Operational Bulletin<br>
 the remaining section dedicates<br>
 * 5 digits to `Platform and OS Version` information<br>
 and<br> 
 * 17 free digits<br>
 then a<br> 
 * pair of `Check Digits`<br>
+
+> ITU (International Telecommunication Union) is the central registration Authority for Issuer Identifier Number (IIN)
 
 The two `Check Digits` are calculated as follows:
 
@@ -80,13 +82,8 @@ Lets analyze the EID.<b>
 * IIN = 034011
 Valid Soluciones Tecnológicas S.A.U.
 http://valid.com.es
-** Country Code: 034 = Spain<br>
+* Country Code: 034 = Spain<br>
 Persistent link: http://handle.itu.int/11.1002/pub/80eefa4f-en<br>
-** Issuer Identifier Number: 011<br>
-
-ITU (International Telecommunication Union) is the central registration Authority for Issuer Identifier Number (IIN), with Major Industry Identifier (MII) 89, for telecommunication purposes.<br>
-The complete list of ITU-registered Issuer Identifier Numbers (IINs) is published periodically as an Annex to the ITU Operational Bulletin (free download https://www.itu.int/pub/T-SP).<br>Persistent link: http://handle.itu.int/11.1002/pub/8144e66e-en<br>
-
-
+* Issuer Identifier Number: 011<br>
 
  
