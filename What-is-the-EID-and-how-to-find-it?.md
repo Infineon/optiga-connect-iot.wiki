@@ -5,7 +5,7 @@ Its the unique HW identifier of an embedded Universal Integrated Circuit Card (e
 
 ## Specifications related to the EID
 
-> For OPTIGATM Connect IoT OC2321 being an eSIM M2M the GSMA Technical Specification SGP.02 defnies the EID
+> For OPTIGATM Connect IoT OC2321 being an eSIM M2M the GSMA Technical Specification SGP.02 defines the EID.
 
 * SGP.02 - the Remote Provisioning Technical Specification for eSIM M2M - specifies the eUICC IDentifier (EID) as a 32-digit decimal value based upon ITU-T E.118.<br>
 The EID begins with the digits '89'. <br>
