@@ -3,12 +3,14 @@
 EID is the short form of eUICC-ID which is the eUICC IDentifier used in the context of Remote SIM Provisioning (RSP) and Management of the eUICC.<br>
 Its the unique HW identifier of an embedded Universal Integrated Circuit Card (eUICC).<br> 
 
-## Specification related to the EID
+## Specifications related to the EID
 
-* SGP.02 specifies the eUICC IDentifier (EID) as a 32-digit decimal value based upon ITU-T E.118.<br>
+> For OPTIGATM Connect IoT OC2321 being an eSIM M2M the GSMA Technical Specification SGP.02 defnies the EID
+
+* SGP.02 - the Remote Provisioning Technical Specification for eSIM M2M - specifies the eUICC IDentifier (EID) as a 32-digit decimal value based upon ITU-T E.118.<br>
 The EID begins with the digits '89'. <br>
 
-* SGP.22 defines the EID by reference to SGP.02.<br>
+* SGP.22 - the Remote Provisioning Technical Specification for eSIM consumer - defines the EID by reference to SGP.02.<br>
 
 * SGP.29 defines the structure and assignment process for EIDs that begin with digits other than '89'.
 
