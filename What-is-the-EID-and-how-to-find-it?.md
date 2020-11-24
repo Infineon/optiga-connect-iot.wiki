@@ -25,15 +25,17 @@ The EID consists of<br>
 followed by a<br>
 * three-digit `Country Code` published by the ITU in its 'List of Recommendation' ITU-T E.164<br>
 and a<br> 
-* three-digit `Issuer Identifier`(IIN). The complete list of ITU-registered IINs is published periodically as an Annex to the ITU Operational Bulletin<br>
+* three-digit `Issuer Identifier`. The complete list of ITU-registered IINs is published periodically as an Annex to the ITU Operational Bulletin<br>
 the remaining section dedicates<br>
 * 5 digits to `Platform and OS Version` information<br>
-and<br> 
-* 17 free digits<br>
-then a<br> 
+a<br> 
+* three-digit `Additional Issuer Information`<br>
+ plus<br>
+* 10 digits of `Indivdual Identification Number`<br>
+finally then a<br> 
 * pair of `Check Digits`<br>
 
-> ITU (International Telecommunication Union) is the central registration Authority for Issuer Identifier Number (IIN)
+> ITU (International Telecommunication Union) is the central registration Authority for Issuer Identifier Numbers
 
 The two `Check Digits` are calculated as follows:
 
