@@ -83,6 +83,9 @@ via the ISO/IEC 7816-UART:
 Lets analyze the EID of an OPTIGA™ Connect IoT OC2321.<b>
 
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/OPTIGA_Connect_IoT/OPTIGA Connect IoT - EID_SGP02_Expl.svg" width="900" title="OPTIGA Connect IoT - EID example">
+
+Fig.: OPTIGA™ Connect IoT - EID example<br>
+
 <br>
 * MII (Major Industry Identifier): 89 = Assigned for Telecommunication purposes<br>
 * Country Code: 034 = Spain<br>
