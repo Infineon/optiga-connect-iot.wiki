@@ -75,6 +75,7 @@ via the ISO/IEC 7816-UART:
 <- 5A 10 89 03 40 11 56 00 10 00 00 00 00 00 00 00 01 21 90 00
 ```
 <br>
+
 > More info on AIDs related to Remote SIM Provisioning can be found [here]
 
 ### EID Interpretation
