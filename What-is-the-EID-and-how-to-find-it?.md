@@ -87,12 +87,13 @@ Lets analyze the EID of an OPTIGA™ Connect IoT OC2321.<b>
 Fig.: OPTIGA™ Connect IoT - EID example<br>
 
 <br>
-* MII (Major Industry Identifier): 89 = Assigned for Telecommunication purposes<br>
-* Country Code: 034 = Spain<br>
-* Issuer Identifier Number: 011 = Valid Soluciones Tecnológicas S.A.U. http://valid.com.es<br>
-* Platform and OS Version: 56001<br>
-* Additional Issuer Information: 00000<br>
-* Indivdual Identification Number: 000000000001<br>
-* Check Digits: 21<br>
+
+* MII (Major Industry Identifier): `89` = Assigned for Telecommunication purposes<br>
+* Country Code: `034` = Spain<br>
+* Issuer Identifier Number: `011` = Valid Soluciones Tecnológicas S.A.U. http://valid.com.es<br>
+* Platform and OS Version: `56001`<br>
+* Additional Issuer Information: `00000`<br>
+* Indivdual Identification Number: `000000000001`<br>
+* Check Digits: `21`<br>
 
  
