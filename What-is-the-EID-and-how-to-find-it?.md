@@ -85,10 +85,10 @@ Lets analyze the EID.<b>
 * MII (Major Industry Identifier): 89 = Assigned for Telecommunication purposes<br>
 * Country Code: 034 = Spain<br>
 * Issuer Identifier Number: 011 = Valid Soluciones Tecnológicas S.A.U. http://valid.com.es<br>
-* Platform and OS Version: xxxxx<br>
-* Additional Issuer Information: xxxxx<br>
-* Indivdual Identification Number: xxxxxxxxxx<br>
-* Check Digits: xx<br>
+* Platform and OS Version: 56001<br>
+* Additional Issuer Information: 000<br>
+* Indivdual Identification Number: 000000000001<br>
+* Check Digits: 21<br>
 
-
+89034011560010000000000000000121
  
