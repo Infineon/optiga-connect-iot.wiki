@@ -20,7 +20,7 @@ The EID has a data length of 32 digits<br>
 
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/OPTIGA_Connect_IoT/OPTIGA Connect IoT - EID_SGP02.svg" width="900" title="OPTIGA Connect IoT - EID (SGP.02)">
 
-Fig.: OPTIGA Connect IoT - EID (SGP.02)<br>
+Fig.: OPTIGA™ Connect IoT - EID (SGP.02)<br>
 
 The EID consists of<br>
 * two digits for the `Major Industry Identifier` (MII) defined by ISO/IEC 7812-1<br>
@@ -80,7 +80,7 @@ via the ISO/IEC 7816-UART:
 
 ### EID Interpretation
 
-Lets analyze the EID.<b>
+Lets analyze the EID of an OPTIGA™ Connect IoT OC2321.<b>
 
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/OPTIGA_Connect_IoT/OPTIGA Connect IoT - EID_SGP02_Expl.svg" width="900" title="OPTIGA Connect IoT - EID example">
 <br>
