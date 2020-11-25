@@ -66,7 +66,7 @@ The EID is stored within the ECASD entity of the eUICC and can be retrieved by t
 One option to get the EID is to read it electronically by means of Command-APDUs (Application Protocol Data Unit)<br> 
 via the ISO/IEC 7816-UART: 
 ``` markdown
-1) SELECT ECASD: A0 00 00 05 59 10 10 FF FF FF FF 89 00 00 02 00
+1) SELECT ECASD: AID = A0 00 00 05 59 10 10 FF FF FF FF 89 00 00 02 00
 -> 00 A4 04 00 10 A0 00 00 05 59 10 10 FF FF FF FF 89 00 00 02 00 
 <- 90 00
 
@@ -75,6 +75,7 @@ via the ISO/IEC 7816-UART:
 <- 5A 10 89 03 40 11 56 00 10 00 00 00 00 00 00 00 01 21 90 00
 ```
 <br>
+> More info on AIDs related to Remote SIM Provisioning can be found [here]
 
 ### EID Interpretation
 
