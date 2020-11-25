@@ -31,9 +31,9 @@ and a<br>
 the remaining section dedicates<br>
 * 5 digits to `Platform and OS Version` information<br>
 a<br> 
-* three-digit `Additional Issuer Information`<br>
+* five-digit `Additional Issuer Information`<br>
  plus<br>
-* 10 digits of `Indivdual Identification Number`<br>
+* 12 digits of `Indivdual Identification Number`<br>
 finally then a<br> 
 * pair of `Check Digits`<br>
 
@@ -86,9 +86,8 @@ Lets analyze the EID.<b>
 * Country Code: 034 = Spain<br>
 * Issuer Identifier Number: 011 = Valid Soluciones Tecnológicas S.A.U. http://valid.com.es<br>
 * Platform and OS Version: 56001<br>
-* Additional Issuer Information: 000<br>
+* Additional Issuer Information: 00000<br>
 * Indivdual Identification Number: 000000000001<br>
 * Check Digits: 21<br>
 
-89034011560010000000000000000121
  
