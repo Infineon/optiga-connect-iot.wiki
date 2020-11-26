@@ -1,3 +1,5 @@
+# What is an AID?
+
 An Application IDentifier (AID) is used to address an application in the eUICC. <br>
 The AID has 16 bytes and consists of a Registered application Provider IDentifier (RID) of five bytes followed by a Proprietary application Identifier eXtension (PIX) of 11 bytes.<br>
 
