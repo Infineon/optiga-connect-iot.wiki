@@ -12,7 +12,7 @@ This is the `direct to consumer` channel. This is required when the end user has
 M2M solution:<br>
 This is for `business to business to consumer` channels. This solution serves the needs of business to business customers, specifically in the Internet of Things (IoT) market.
 
-> OPTIGA Connect IoT OC2321 is belongs to the M2M solution defined by the following GSMA specifiactions:  
+> OPTIGA Connect IoT OC2321 belongs to the M2M solution defined by the following GSMA specifications:  
 
 
 
