@@ -1,13 +1,22 @@
 # What is an AID?
 
 An Application IDentifier (AID) is used to address an application in the eUICC. <br>
-The AID has 16 bytes and consists of a Registered application Provider IDentifier (RID) of five bytes followed by a Proprietary application Identifier eXtension (PIX) of 11 bytes.<br>
+The AID has 16 bytes and consists of a <br>
+
+* Registered application Provider IDentifier (RID) of five bytes<br>
+followed by a<br> 
+
+* Proprietary application Identifier eXtension (PIX) of 11 bytes.<br>
 
 >AID = RID || PIX
 
 The structure of the AID is defined in ETSI TS 101 220.<br>
 
-<img src="./OPTIGA Connect IoT - AID.svg" width="900" title="OPTIGA Connect IoT - AID">
+<img src="https://github.com/Infineon/Assets/blob/master/Pictures/OPTIGA_Connect_IoT/OPTIGA Connect IoT - AID.svg" width="900" title="OPTIGA Connect IoT - AID">
+
+Fig.: OPTIGA™ Connect IoT - AID<br>
+
+## RID
 
 The RID enables the application provider to differentiate among the different applications offered.<br>
 The RID is issued by the ISO/IEC 7816-5 registration authority. 
