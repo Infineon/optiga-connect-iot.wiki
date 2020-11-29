@@ -1,10 +1,7 @@
-As the name Subscriber Identity Module (SIM) implies, a SIM card holds the identity of the subscriber, which enables users
-to be registered to the telecommunication network of a Mobile Networt Operator (MNO).<br> 
+As the name `Subscriber Identity Module` (SIM) implies, a SIM card holds the identity of the subscriber, which enables users
+to be registered to the telecommunication network of a `Mobile Networt Operator` (MNO).<br> 
 In addition to<br>
-* Identification<br>
-
-and<br>
-* Authentication<br>
+* identification and authentication<br>
 
 the SIM card can also store the subscriber’s information on<br>
 
