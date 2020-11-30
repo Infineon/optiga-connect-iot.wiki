@@ -9,7 +9,7 @@ Verification of an EID is performed as follows:
 * Using the 32 digits as a decimal integer, compute the remainder of that number on division by 97.
 * If the remainder of the division is 1, the verification is successful; else the EID is invalid.
 
-Use the modulus operator `%`, it returns the remainder.
+> As an example in C using the modulus operator `%`, returns the remainder:
 
 ``` markdown
 
@@ -21,8 +21,6 @@ else
 {
     //EID invalid
 }
-
-EID example= 89034011560010000000000000000121
 
 ```
 
@@ -30,16 +28,9 @@ EID example= 89034011560010000000000000000121
 
 ``` markdown
 
-if (EID % 97 == 1)
-{
-    //EID valid
-}
-else
-{
-    //EID invalid
-}
-
 EID example= 89034011560010000000000000000121
+
+89034011560010000000000000000121 % 97 = 1 -> EID valid
 
 ```
 
