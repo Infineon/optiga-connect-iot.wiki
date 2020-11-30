@@ -16,16 +16,17 @@ and other subscriber-specific data.
 
 * a central processor unit (CPU) 
 * an operating system (OS) 
-* with electronically erasable programmable read-only memory (EEPROM)
 * Random Access Memory (RAM) that controls the program execution flow 
-* a Read- Only Memory (ROM) which controls the operating system workflow, user authentication, data encryption algorithm, and other applications.<br>
+* FLASH memory that can be electrically erased and reprogrammed which controls the operating system workflow, user authentication, data encryption algorithm, and other applications.<br>
 
 ## SIM card file system
 
 The SIM card file system is organized in a hierarchal tree structure and
 resides in the EEPROM for storing data such as names and phone number entries, text messages, and network service settings.
 
-The anatomy of the file system—as demonstrated in Figure 1—includes three types of files: <br>
+Fig.: SIM file system
+
+The anatomy of the file system includes three types of files: <br>
 
 * Master File (MF)
 * Dedicated Files (DF)
