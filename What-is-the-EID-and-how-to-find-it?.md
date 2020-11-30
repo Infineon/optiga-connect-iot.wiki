@@ -47,7 +47,6 @@ The two `Check Digits` are calculated as follows:
 If the result is one digit long, its value shall be prefixed by one digit of 0.<br>
 When stored as a byte string, the first digit shall be put into the highest four bits of the first byte<br>
 
-Annex J provides a description of how the verification of an EID is performed.
 
 ## Where to find the EID
 
