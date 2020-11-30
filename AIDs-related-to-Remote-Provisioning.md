@@ -36,8 +36,6 @@ RID &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Provider|Co
 
 ## PIX
 
-A subset of the PIX is the TAR (Toolkit Application Reference).<br>
-The TAR is used to uniquely identify a second level application (e.g. Toolkit Application).<br> 
 The coding of the PIX for the AIDs of  ISD-R, ISD-P and ECASD are defined in Annex H of SGP.02 as follows:
 
 The PIX is Byte-No 6 to 16 of the AID.
@@ -63,15 +61,17 @@ Byte-No 13 to 16<br>
 * Embedded UICC Remote Provisioning and Subscription Management'<br>
 * Fixed value 1010
 
-
+A subset of the PIX is the TAR (Toolkit Application Reference).<br>
+The TAR is used to uniquely identify a second level application (e.g. Toolkit Application).<br> 
 
 ### AIDs of the eUICC entities:
 
 Security Domains
 The eUICC architecture comprises the following Security Domains for the purpose of Platform and Profile Management:
- The ISD-R is the representative of the off-card entity SM-SR
- The ECASD is the representative of the off-card entity CI
- An ISD-P is the representative of an off-card entity SM-DP. An eUICC can contain more than one ISD-P
+
+* The ISD-R is the representative of the off-card entity SM-SR
+* The ECASD is the representative of the off-card entity CI
+* An ISD-P is the representative of an off-card entity SM-DP. An eUICC can contain more than one ISD-P
 
 
 The following table lists the predefined AIDs of the three eUICC entities ECASD, ISD-R and ISD-P as per ETSI TS 101 220: 
