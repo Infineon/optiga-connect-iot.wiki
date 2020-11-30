@@ -34,6 +34,8 @@ RID &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Provider|Co
 |A000000087|Third Generation Partnership Project (3GPP)|France
 |A000000559|GSMA (GSM Association)|United Kingdom|
 
+## PIX
+
 A subset of the PIX is the TAR (Toolkit Application Reference).<br>
 The TAR is used to uniquely identify a second level application (e.g. Toolkit Application).<br> 
 The coding of the PIX for the AIDs of  ISD-R, ISD-P and ECASD are defined in Annex H of SGP.02 as follows:
@@ -43,7 +45,7 @@ The PIX is Byte-No 6 to 16 of the AID.
 Byte-No 6 to 7<br>
 
 * Application Code<br>
-* Embedded UICC Remote Provisioning and Subscription Management'<br>
+* Embedded UICC Remote Provisioning and Subscription Management<br>
 * Fixed value 10 10<br>
 
 Byte-No 8 to 9<br>
