@@ -64,6 +64,10 @@ Byte-No 13 to 16<br>
 A subset of the PIX is the TAR (Toolkit Application Reference).<br>
 The TAR is used to uniquely identify a second level application (e.g. Toolkit Application).<br> 
 
+<img src="https://github.com/Infineon/Assets/blob/master/Pictures/OPTIGA_Connect_IoT/OPTIGA Connect IoT - AID_detail.svg" width="900" title="OPTIGA Connect IoT - AID details">
+
+Fig.: OPTIGA™ Connect IoT - AID details<br>
+
 ### AIDs of the eUICC entities:
 
 Security Domains
