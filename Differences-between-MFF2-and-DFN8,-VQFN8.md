@@ -24,7 +24,7 @@ MFF2 pinout indexing specified in ETSI TS102671 (see upper table, middle row) is
 This is creates confusion.<br> 
 Consequently the correct pinout is:<br>
 
-| <div style="width:80px">Pin Number</div> | Contact Number
+| <div style="width:80px">Pin Number</div> | Contact Name
 | ---------------------------- | ---------------------|
 |Pin 1	|GND
 |Pin 2	|SWIO
