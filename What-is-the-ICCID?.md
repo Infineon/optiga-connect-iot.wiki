@@ -1,4 +1,4 @@
-# Example ICCID for OPTIGA Connect IoT:
+# Example ICCID for OPTIGA™ Connect IoT:
 
 It is a 19-digit (18+1) ICCID:<br
 
