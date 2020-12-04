@@ -30,7 +30,7 @@ It is a 19-digit (18+1) ICCID:<br
 ## Analysis
 
 89 = MII is always 89, 2 fixed digits for telecommunication<br>
-31 = Country Code of Netherlands. The related office of our Connectivity partner TATA for this solution is located in the Netherlands.
+31 = Country Code of Netherlands. The related office of our Connectivity partner TATA for this solution is located in the Netherlands.<br>
 07082030724573 = A sequential individual serial number<br>
 2 = Check digit. Single digit calculated from the other digits using the Luhn Algorithm<br>
 
