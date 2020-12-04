@@ -1,3 +1,10 @@
+# Integrated Circuit Card IDentifier (ICCID)
+
+The ICCID is the unique number to identify a Profile in an eUICC. <br>
+
+ICCID is defined according to ITU-T recommendation E.118, with the derivation that up to 20 digits are allowed.<br>
+
+
 # Example ICCID for OPTIGA™ Connect IoT:
 
 It is a 19-digit (18+1) ICCID:<br
