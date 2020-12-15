@@ -33,9 +33,9 @@ The regions in the below list link to sub-lists of countries and their MCCs in o
 |3|[North America and Caribbean](./What-is-MCC-and-MNC%3F#3xx---north-america-and-caribbean)
 |4|[Asia and Middle East](./What-is-MCC-and-MNC%3F#4xx---asia-and-middle-east)
 |5|[Australia and Oceania](./What-is-MCC-and-MNC%3F#5xx---australia-and-oceania)
-|6|[Africa](./What is MCC and MNC?#relative link)
-|7|[South and Central America](./What is MCC and MNC?#relative link)
-|9|[Worldwide (Satellite, Air-aboard aircraft, Maritime-aboard ships, Antarctica)](./What is MCC and MNC?#relative link)<br>
+|6|[Africa](./What-is-MCC-and-MNC%3F#6xx---africa)
+|7|[South and Central America](./What-is-MCC-and-MNC%3F#7xx---south-and-central-america)
+|9|[Worldwide (Satellite, Air-aboard aircraft, Maritime-aboard ships, Antarctica)](./What-is-MCC-and-MNC%3F#9xx---worldwide-satellite-air-aboard-aircraft-maritime-aboard-ships-antarctica)<br>
 
 
 ## 2xx - Europe
