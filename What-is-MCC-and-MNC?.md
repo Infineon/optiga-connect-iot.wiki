@@ -29,8 +29,8 @@ The regions in the below list link to sub-lists of countries and their MCCs in o
 | <div style="width:145px">1st MCC digit</div> | Description/Region                           |
 | ---------------------------- | ------------------------------------- |
 |0|Test networks
-|2|[Europe](https://github.com/Infineon/optiga-connect-iot/wiki/What-is-MCC-and-MNC%3F/#2xx---europe)
-|3|[North America and Caribbean](./What is MCC and MNC?#3xx---North-America-and-Caribbean)
+|2|[Europe](./What-is-MCC-and-MNC%3F/#2xx---europe)
+|3|[North America and Caribbean](./wiki/What-is-MCC-and-MNC%3F#3xx---north-america-and-caribbean)
 |4|[Asia and Middle East](./What is MCC and MNC?#local link)
 |5|[Australia and Oceania](./What is MCC and MNC?#local link)
 |6|[Africa](./What is MCC and MNC?#relative link)
