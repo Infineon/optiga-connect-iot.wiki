@@ -12,9 +12,9 @@ The combination of MCC and MNC in one string is called HNI (Home Network Identit
 
 If you add the MSIN (Mobile Subscriber Identification Number) to the HNI you get the so called IMSI (Integrated Mobile Subscriber Identity).<br>
 
-The Mobile Country Code (MCC) consists of three decimal digits.<br>
+* The Mobile Country Code (MCC) consists of three decimal digits.<br>
 
-The Mobile Network Code (MNC) consists of two or three decimal digits.<br>
+* The Mobile Network Code (MNC) consists of two or three decimal digits.<br>
 
 >Note: MNCs `01` and `001` have differnet meanings 
 
