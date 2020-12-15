@@ -30,9 +30,9 @@ The regions in the below list link to sub-lists of countries and their MCCs in o
 | ---------------------------- | ------------------------------------- |
 |0|Test networks
 |2|[Europe](./What-is-MCC-and-MNC%3F/#2xx---europe)
-|3|[North America and Caribbean](./wiki/What-is-MCC-and-MNC%3F#3xx---north-america-and-caribbean)
-|4|[Asia and Middle East](./What is MCC and MNC?#local link)
-|5|[Australia and Oceania](./What is MCC and MNC?#local link)
+|3|[North America and Caribbean](./What-is-MCC-and-MNC%3F#3xx---north-america-and-caribbean)
+|4|[Asia and Middle East](./What-is-MCC-and-MNC%3F#4xx---asia-and-middle-east)
+|5|[Australia and Oceania](./What-is-MCC-and-MNC%3F#5xx---australia-and-oceania)
 |6|[Africa](./What is MCC and MNC?#relative link)
 |7|[South and Central America](./What is MCC and MNC?#relative link)
 |9|[Worldwide (Satellite, Air-aboard aircraft, Maritime-aboard ships, Antarctica)](./What is MCC and MNC?#relative link)<br>
