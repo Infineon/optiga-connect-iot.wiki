@@ -1,14 +1,16 @@
 # Mobile Country Code (MCC) and Mobile Network Code (MNC)<br>
 
-Mobile Country Codes (MCC) are used in wireless telephone networks (GSM, CDMA, UMTS, etc.) in order to identify the country which a mobile subscriber belongs to.<br>
+The Mobile Country Code (MCC) is used in wireless telephone networks (GSM, CDMA, UMTS, etc.) in order to identify the `country` which a mobile subscriber belongs to.<br>
+The Mobile Network Code (MNC) is used to identify a Mobile Network Operator and is assigned by each country independently.<br>
 
 The ITU-T Recommendation E.212 defines the Mobile Country Code (MCC) as well as Mobile Network Code (MNC).<br>
 
 In order to uniquely identify a mobile subscribers network the MCC is combined with a Mobile Network Code (MNC).<br> 
 
 The combination of MCC and MNC in one string is called HNI (Home Network Identity)
+> HNI = MCC || MNC
 
->e.g. MCC= 262 and MNC = 01 results in an HNI of 26201).<br>
+>e.g. MCC= 262 and MNC = 01 results in an HNI of 26201 identifing Germany/Telekom.<br>
 
 If you add the MSIN (Mobile Subscriber Identification Number) to the HNI you get the so called IMSI (Integrated Mobile Subscriber Identity).<br>
 
