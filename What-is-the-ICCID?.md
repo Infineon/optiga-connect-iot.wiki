@@ -11,14 +11,13 @@ ISO/IEC 7812-2 (Identification cards – Identification of issuers – Part 2: A
 
 The maximum length of the visible card number (primary account number) shall be 19 (18+1) digits and is composed of the following subparts:<br
 
-* Major Industry Identifier (MII);
+* Major Industry Identifier (MII); 2 fixed digits; static value 89
 * Country Code;
 * Issuer Identifier;
 * Individual Account Identification Number;
-* (Parity) Check Digit calculated from the other digits according to the Luhn Algorithm (see ISO/IEC 7812-1, Annex B); Single digit;
-Check Digit - Single digit  using the Luhn Algorithm.<br> 
+* (Parity) Check Digit calculated from the other digits according to the Luhn Algorithm (see ISO/IEC 7812-1, Annex B); Single digit;<br> 
 
-In addition to the parity check digit, OAs may incorporate a validation check device in some location on the card which could be changed when new cards are issued. 
+In addition to the parity check digit, Operating Agencies may incorporate a validation check device in some location on the card which could be changed when new cards are issued. 
 Individual Account Identification Number - length is variable, but every number under one II will have the same length.<br>
 This Account Number must be a Unique Identifier within a Issuer Identification Number
 
