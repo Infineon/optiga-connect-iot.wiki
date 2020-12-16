@@ -1,6 +1,6 @@
 # Integrated Circuit Card IDentifier (ICCID)
 
-An ICCID is the unique number to identify a Profile in an eUICC. <br>
+An ICCID is the unique number to identify each `Profile` in an eUICC. <br>
 It is stored in the eUICC<br>
 The ICCID is defined according to ITU-T recommendation E.118, with the derivation that up to 20 digits are allowed.<br>
 
@@ -9,7 +9,7 @@ The ICCID is defined according to ITU-T recommendation E.118, with the derivatio
 The numbering is based on ISO/IEC 7812-1 (Identification cards – Identification of issuers – Part 1: Numbering system) and
 ISO/IEC 7812-2 (Identification cards – Identification of issuers – Part 2: Application and registration procedures). 
 
-The maximum length of the visible card number (primary account number) shall be 19 (18+1) digitsand is composed of the following subparts:<br
+The maximum length of the visible card number (primary account number) shall be 19 (18+1) digits and is composed of the following subparts:<br
 
 * Major Industry Identifier (MII);
 * country code;
