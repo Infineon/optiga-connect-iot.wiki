@@ -6,19 +6,22 @@ The ICCID is defined according to ITU-T recommendation E.118, with the derivatio
 
 # Definition of ICCID
 
-The number is composed of the following subparts:<br>
+The numbering is based on ISO/IEC 7812-1 (Identification cards – Identification of issuers – Part 1: Numbering system) and
+ISO/IEC 7812-2 (Identification cards – Identification of issuers – Part 2: Application and registration procedures). 
 
-Issuer Identification Number (IIN) - Maximum of seven digits:
+The maximum length of the visible card number (primary account number) shall be 19 (18+1) digitsand is composed of the following subparts:<br
 
-* Major Industry Identifier (MII), 2 fixed digits, 89 for Telecommunication purposes.<br>
-* Mobile Network Code (MNC), 1–4 digits, as defined by ITU-T recommendation E.164<br>
-List of Recommendation ITU-T E.164 assigned country codes Year: 2016<br>
-Persistent link: http://handle.itu.int/11.1002/pub/80eefa4f-en<br>
+* Major Industry Identifier (MII);
+* country code;
+* issuer identifier;
+* individual account identification number;
+* parity check digit computed according to the Luhn formula (see ISO/IEC 7812-1, Annex B).
+Check Digit - Single digit calculated from the other digits using the Luhn Algorithm.<br> 
 
-Home Location Register - 2 digits
-Individual Account Identification Number - length is variable, but every number under one IIN will have the same length.<br>
+In addition to the parity check digit, OAs may incorporate a validation check device in some location on the card which could be changed when new cards are issued. 
+Individual Account Identification Number - length is variable, but every number under one II will have the same length.<br>
 This Account Number must be a Unique Identifier within a Issuer Identification Number
-Check Digit - Single digit calculated from the other digits using the Luhn Algorithm.<br>
+
 
 # Example ICCID for OPTIGA™ Connect IoT:
 
