@@ -33,4 +33,6 @@ It is a 19-digit (18+1) ICCID:<br>
 07082030724573 = A sequential individual serial number<br>
 2 = Check digit. Single digit calculated from the other digits using the Luhn Algorithm<br>
 
-## Country Code Examples
+## Country Code (CC)
+
+You might look up the Country Codes in the 4th. column of these [Tables]() 
