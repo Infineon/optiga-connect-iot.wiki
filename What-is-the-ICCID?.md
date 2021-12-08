@@ -9,7 +9,7 @@ The ICCID is defined according to ITU-T recommendation E.118, with the derivatio
 The numbering is based on ISO/IEC 7812-1 (Identification cards – Identification of issuers – Part 1: Numbering system) and
 ISO/IEC 7812-2 (Identification cards – Identification of issuers – Part 2: Application and registration procedures). 
 
-The maximum length of the visible card number (primary account number) shall be 19 (18+1) digits and is composed of the following subparts:<br
+The maximum length of the visible card number (primary account number) shall be 19 (18+1) digits and is composed of the following subparts:<br>
 
 * Major Industry Identifier (MII); 2 fixed digits; static value 89
 * Country Code;
