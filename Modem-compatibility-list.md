@@ -20,8 +20,8 @@ Here's a list of modems we have successfully tested so far.
 
  | Model            | RAT                          | DUT					             | Result         |
  | ------------------ | --------------------------- | -------------------------------- | -----------------|
- | A7670E         | 4G Cat.1, 2G           | OC2321                           | PASS           |
- |SIM7600G-H  | 4G Cat.4, 3G, 2G   | OC2321                           |  PASS          |
+ | A7670E         | 4G (Cat.1), 2G           | OC2321                           | PASS           |
+ |SIM7600G-H  | 4G (Cat.4), 3G, 2G   | OC2321                           |  PASS          |
 
 
 ## Telit
