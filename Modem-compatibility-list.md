@@ -2,7 +2,7 @@
 
 At Infineon it is not enough to test products against relevant specifications in test labs, but from our experience we know that it is even more important to verify products under real life conditions. There are always inevitable deltas between test benches and the products operating in the field.
 
-This is why Infineon is permanently striving to close this gap by testing our eSIM solution OPTIGA™ Connect IoT with real cellular modems and documenting its RSP (Remote SIM Provisioning) capablities.
+This is why Infineon is permanently striving to close this gap by testing our eSIM solution OPTIGA™ Connect IoT with real cellular modems and documenting its RSP (Remote SIM Provisioning) capabilities.
  
 Here's a list of modems we have successfully tested so far.
 
@@ -41,4 +41,4 @@ Here's a list of modems we have successfully tested so far.
 
 Contact us at support@infineon.com to discuss the details of the tests <br> 
 or if you want to see your module on our OPTIGA CONNECT IOT MODEM COMPATIBILITY LIST. <br>
-We are always looking for more modules to test. 
+We are always looking for more modules to test.
