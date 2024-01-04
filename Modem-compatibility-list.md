@@ -23,27 +23,27 @@ Here's a list of modems we have successfully tested so far.
 | Model        | RAT                             | DUT				  	             | Result         |
 | ------------------ | -------------------------- | ------------------------------ | -----------------|
 | BG95-M3     | LTE Cat M1, Cat NB2, 3G           | OC2321  | PASS          |
-| BG96        | LTE Cat M1, Cat NB1, 3G           | OC2321  |  PASS         |
+| BG96        | LTE Cat M1, Cat NB1, 3G           | OC2321  | PASS          |
 | EC20F       | 4G (Cat.3), 3G, 2G                | OC2321  | PASS          |
-| EC200N-CN   | 4G (Cat.1), 3G, 2G                | OC2321, OC2322 | PASS          |
-| EC200U-CN   | 4G (Cat.1), 3G, 2G                | OC2321, OC2322 | PASS          |
-| EC21-AUX    | 4G (Cat.1), 3G, 2G                | OC2321   | PASS          |
-| EC25EU      | 4G (Cat.4), 3G, 2G                | OC2321   | PASS          |
-| EC25EUX     | 4G (Cat.4), 3G, 2G                | OC2321   | PASS          |
-| EG21-G      | 4G (Cat.1), 3G, 2G                | OC2321, OC2322 | PASS          |
-| EG91-EX     | 4G (Cat.1), 3G, 2G                | OC2321, OC2322 | PASS          |
-| EM05-G      | 4G (Cat.4), 3G, 2G                | OC2321 | PASS          |
+| EC200N-CN   | 4G (Cat.1), 3G, 2G                | OC2321, OC2322 | PASS   |
+| EC200U-CN   | 4G (Cat.1), 3G, 2G                | OC2321, OC2322 | PASS   |
+| EC21-AUX    | 4G (Cat.1), 3G, 2G                | OC2321   | PASS         |
+| EC25EU      | 4G (Cat.4), 3G, 2G                | OC2321   | PASS         |
+| EC25EUX     | 4G (Cat.4), 3G, 2G                | OC2321   | PASS         |
+| EG21-G      | 4G (Cat.1), 3G, 2G                | OC2321, OC2322 | PASS   |
+| EG91-EX     | 4G (Cat.1), 3G, 2G                | OC2321, OC2322 | PASS   |
+| EM05-G      | 4G (Cat.4), 3G, 2G                | OC2321 | PASS           |
 
 ## SIMCom
 
 | Model            | RAT                          | DUT					             | Result         |
 | ------------------ | --------------------------- | -------------------------------- | -----------------|
-| A7670E      | 4G (Cat.1), 2G       | OC2321, OC2322                   | PASS           |
-| SIM7000G    | LTE Cat M1           | OC2321                           | PASS          |
-| SIM7600G-H  | 4G (Cat.4), 3G, 2G   | OC2321, OC2322                   | PASS          |
+| A7670E      | 4G (Cat.1), 2G       | OC2321, OC2322                   | PASS        |
+| SIM7000G    | LTE Cat M1           | OC2321                           | PASS        |
+| SIM7600G-H  | 4G (Cat.4), 3G, 2G   | OC2321, OC2322                   | PASS        |
 
 
-## Telit
+## Telit Cinterion
 
 | Model                 | RAT                                                    | DUT	        | Result    |
 | ---------------------- | ----------------------------------------------- | ------------- | -------------|
