@@ -21,6 +21,7 @@ AT#HSEN?
 &nbsp;&nbsp;&nbsp;&nbsp;#HSEN: 1,0  `Hot-swap is enabled for SIM slot 0`  
 &nbsp;&nbsp;&nbsp;&nbsp;OK  
 
+`Read the detection mode of the configured SIMIN pin`  
 AT#SIMINCFG?  
 &nbsp;&nbsp;&nbsp;&nbsp;#SIMINCFG: 1,0  
 &nbsp;&nbsp;&nbsp;&nbsp;OK  
