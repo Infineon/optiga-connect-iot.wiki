@@ -18,22 +18,22 @@ If a Telit modem is unable to detect the eSIM, try disabling the **hot-swap SIM 
 
 `Check whether hot-swap is currently enabled or not`  
 AT#HSEN?  
-#HSEN: 1,0  `Hot-swap is enabled for SIM slot 0`  
-OK  
+&nbsp;&nbsp;&nbsp;&nbsp;#HSEN: 1,0  `Hot-swap is enabled for SIM slot 0`  
+&nbsp;&nbsp;&nbsp;&nbsp;OK  
 
 AT#SIMINCFG?  
-#SIMINCFG: 1,0  
-OK  
+&nbsp;&nbsp;&nbsp;&nbsp;#SIMINCFG: 1,0  
+&nbsp;&nbsp;&nbsp;&nbsp;OK  
 
 `Disable the hot-swap SIM feature`  
 AT#HSEN=0,0  
-OK  
+&nbsp;&nbsp;&nbsp;&nbsp;OK  
 
 `Reboot the modem for new setting to take effect`  
 AT#REBOOT  
-OK  
+&nbsp;&nbsp;&nbsp;&nbsp;OK  
 
 `Verify that the modem can now detect the eSIM`  
 AT+CPIN?  
-+CPIN: READY  
-OK  
+&nbsp;&nbsp;&nbsp;&nbsp;+CPIN: READY  
+&nbsp;&nbsp;&nbsp;&nbsp;OK  
