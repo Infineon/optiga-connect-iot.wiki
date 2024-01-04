@@ -6,17 +6,33 @@ This is why Infineon is permanently striving to close this gap by testing our eS
  
 Here's a list of modems we have successfully tested so far.
 
+## MobileTek
+
+| Model        | RAT                             | DUT				  	             | Result         |
+| ------------------ | -------------------------- | ------------------------------ | -----------------|
+| L506XCF | 4G (Cat.1), 3G, 2G           | OC2321, OC2322  | PASS          |
+
+## Murata
+
+| Model        | RAT                             | DUT				  	             | Result         |
+| ------------------ | -------------------------- | ------------------------------ | -----------------|
+| Type 1SC | LTE Cat M1           | OC2321  | PASS          |
+
 ## Quectel
 
 | Model        | RAT                             | DUT				  	             | Result         |
 | ------------------ | -------------------------- | ------------------------------ | -----------------|
 | BG95-M3     | LTE Cat M1, Cat NB2, 3G           | OC2321  | PASS          |
 | BG96        | LTE Cat M1, Cat NB1, 3G           | OC2321  |  PASS         |
+| EC20F       | 4G (Cat.3), 3G, 2G                | OC2321  | PASS          |
 | EC200N-CN   | 4G (Cat.1), 3G, 2G                | OC2321, OC2322 | PASS          |
 | EC200U-CN   | 4G (Cat.1), 3G, 2G                | OC2321, OC2322 | PASS          |
+| EC21-AUX    | 4G (Cat.1), 3G, 2G                | OC2321   | PASS          |
 | EC25EU      | 4G (Cat.4), 3G, 2G                | OC2321   | PASS          |
+| EC25EUX     | 4G (Cat.4), 3G, 2G                | OC2321   | PASS          |
 | EG21-G      | 4G (Cat.1), 3G, 2G                | OC2321, OC2322 | PASS          |
 | EG91-EX     | 4G (Cat.1), 3G, 2G                | OC2321, OC2322 | PASS          |
+| EM05-G      | 4G (Cat.4), 3G, 2G                | OC2321 | PASS          |
 
 ## SIMCom
 
@@ -31,10 +47,11 @@ Here's a list of modems we have successfully tested so far.
 
 | Model                 | RAT                                                    | DUT	        | Result    |
 | ---------------------- | ----------------------------------------------- | ------------- | -------------|
-| FN990A28  | 5G, 4G (Cat.19), 3G          | OC2322  |  PASS     |
-| LE910C1-EU  | 4G (Cat.1), 3G, 2G         | OC2321  | PASS      |
-| LN920A6-WW  | 4G (Cat.6), 3G, 2G         | OC2321, OC2322  |  PASS     |
-| ME910C1-WW  | LTE Cat M1, Cat NB1, 2G    | OC2321  |  PASS     |
+| EXS62-W     | LTE Cat M1                 | OC2321, OC2322  | PASS     |
+| FN990A28    | 5G, 4G (Cat.19), 3G        | OC2322          | PASS     |
+| LE910C1-EU  | 4G (Cat.1), 3G, 2G         | OC2321          | PASS     |
+| LN920A6-WW  | 4G (Cat.6), 3G, 2G         | OC2321, OC2322  | PASS     |
+| ME910C1-WW  | LTE Cat M1, Cat NB1, 2G    | OC2321          | PASS     |
 
 ## u-blox
 
