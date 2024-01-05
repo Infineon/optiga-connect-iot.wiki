@@ -1,12 +1,12 @@
 ## Modem is unable to detect eSIM
 
 ### Design-related
-- Check the board schematics, in particular, the eSIM power supply and ISO7816 interface to the modem.  Refer to Chapter 3 in the eSIM [Datasheet](https://www.infineon.com/cms/en/product/security-smart-card-solutions/optiga-embedded-security-solutions/optiga-connect/optiga-connect-iot/).
+- Check the board schematics, in particular, the eSIM power supply and ISO7816 interface to the modem.  Refer to the **Design-in** chapter in the eSIM [Datasheet](https://www.infineon.com/cms/en/product/security-smart-card-solutions/optiga-embedded-security-solutions/optiga-connect/optiga-connect-iot/).
 
 - Make use of the [CAD files](https://github.com/Infineon/optiga-connect-iot/tree/master/support/PCB-Design) for the eSIM layout in the board PCB.
 
 - Verify that the modem SIM_VCC pin can deliver sufficient power to the eSIM and other components on the ISO7816 lines.  Consider that:
-    - An eSIM may require a higher current than a classic SIM card.  Refer to Chapter 4 in the eSIM [Datasheet](https://www.infineon.com/cms/en/product/security-smart-card-solutions/optiga-embedded-security-solutions/optiga-connect/optiga-connect-iot/).
+    - An eSIM may require a higher current than a classic SIM card.  Refer to the **Electrical Characteristics** chapter in the eSIM [Datasheet](https://www.infineon.com/cms/en/product/security-smart-card-solutions/optiga-embedded-security-solutions/optiga-connect/optiga-connect-iot/).
     - Since an eSIM is non-detachable, components for ESD protection (resistors, diodes, [eClamps](https://www.semtech.com/products/circuit-protection/esd-emi-filter-devices/eclamp2455k)) may be unnecessary.
 
 ### Board-related
@@ -45,5 +45,9 @@
 
 ## Modem is unable to perform Remote SIM Provisioning (RSP) e.g. download a profile  
 
-- Verify that the modem is listed in the [Modem Compatibility List](https://github.com/Infineon/optiga-connect-iot/wiki/Modem-compatibility-list). 
+- Check whether the modem is listed in the [Modem Compatibility List](https://github.com/Infineon/optiga-connect-iot/wiki/Modem-compatibility-list).
+
+- If the modem is not listed, contact Infineon Technical Support or an Infineon distributor.
+
+- To learn more about modem requirements to support RSP, refer to the **System Integration** chapter in the eSIM [Datasheet](https://www.infineon.com/cms/en/product/security-smart-card-solutions/optiga-embedded-security-solutions/optiga-connect/optiga-connect-iot/).
 
