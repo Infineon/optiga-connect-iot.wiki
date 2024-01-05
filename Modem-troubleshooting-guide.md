@@ -1,39 +1,49 @@
 ## Modem is unable to detect eSIM
 
-### Design related
-- Check the board schematics, in particular, the eSIM power supply and interface to the modem.  Refer to Chapter 3 in the eSIM [Datasheet](https://www.infineon.com/cms/en/product/security-smart-card-solutions/optiga-embedded-security-solutions/optiga-connect/optiga-connect-iot/).
+### Design-related
+- Check the board schematics, in particular, the eSIM power supply and ISO7816 interface to the modem.  Refer to Chapter 3 in the eSIM [Datasheet](https://www.infineon.com/cms/en/product/security-smart-card-solutions/optiga-embedded-security-solutions/optiga-connect/optiga-connect-iot/).
 
 - Make use of the [CAD files](https://github.com/Infineon/optiga-connect-iot/tree/master/support/PCB-Design) for the eSIM layout in the board PCB.
 
 - Verify that the modem SIM_VCC pin can deliver sufficient power to the eSIM and other components on the ISO7816 lines.  Consider that:
     - An eSIM may require a higher current than a classic SIM card.  Refer to Chapter 4 in the eSIM [Datasheet](https://www.infineon.com/cms/en/product/security-smart-card-solutions/optiga-embedded-security-solutions/optiga-connect/optiga-connect-iot/).
-    - Since an eSIM is non-detachable, components for ESD protection (diodes, eClamp IC) may be unnecessary.
+    - Since an eSIM is non-detachable, components for ESD protection (resistors, diodes, [eClamps](https://www.semtech.com/products/circuit-protection/esd-emi-filter-devices/eclamp2455k)) may be unnecessary.
 
-### Board related
-- if eSIM is soldered to a SIM card slot, verify that the eSIM pins are electrically connected to the modem pins
-    
-    
-### Configuration related
-- verify that modem SIM detection pin is disabled; hot-swap feature is disabled
-    <link to Modem SIM detection pin>
-
-- if modem can support multiple SIM devices, verify that the eSIM is selected, usually by sending the appropriate AT command.  Refer to the modem AT Command Guide.
+### Board-related
+- If the eSIM is soldered to a SIM card slot as a prototype, verify that the eSIM pins are electrically-connected to the modem pins.
 
     
+### Configuration-related
+- Read the modem documentation to see how to disable the SIM detection pin.  If the modem supports **SIM hot-swapping** feature, consider disabling the feature.  More on this [topic](https://github.com/Infineon/optiga-connect-iot/wiki/Modem-SIM-detection-pin).
+
+- If the modem has support for more than 1 SIM, verify that the eSIM is the **active** SIM.  To specify the active SIM, a proprietary AT command may need to be sent.  Refer to the modem AT Command Guide.
+
+- If the modem already has an integrated SIM, verify that the eSIM is not assigned to the same 'slot' as the integrated SIM.
+
 
 ## Modem is unable to attach to the network
 
-- verify that eSIM EIDs have been registerd with TATA
-- verify that eSIM data subscription plan has not expired
-- verify that the data quota has not been reached
-- verify that the APN "move.dataxs.mobi" has been set using AT+CGDCONT
-- (if your application requires IPv6 but is unable to get an IPv6 address) contact your TATA representative for support.
+- Verify that the eSIM EID has been registered with TATA.  If you have an account on [TATA MOVE](https://portal.move.tatacommunications.com/), enter the EID in the search field of the **Connections Inventory** menu and see if it can be found.  
+
+- Verify that the eSIM subscription has not been terminated.  [TATA MOVE](https://portal.move.tatacommunications.com/) **Connections Inventory** menu can be used to show active and terminated eSIM EIDs.  
+![image](https://github.com/Infineon/optiga-connect-iot/assets/153075140/6bf58920-b32b-4af5-b245-f8fc525a864c)
+
+- Verify that the eSIM has data credit available.  
+![image](https://github.com/Infineon/optiga-connect-iot/assets/153075140/8b49ecf9-185b-41a5-94b2-d5a7dcffa7f7)
+
+- Verify that the application has set the APN **move.dataxs.mobi** using **AT+CGDCONT** command.  
+
+- If your application requires IPv6, contact your TATA representative for support.
 
 
 ## Modem is unable to send and receive SMS
-- contact your TATA representative for the SMS-add on package
-- verify that your SMS quota has not been reached
 
-## Modem is unable to download a profile or switch profile
-- verify that the modem is compatible with eSIM IoT
-    <link to compatibility list>
+- Contact your TATA representative for the SMS-add on package.  
+
+- Verify that the eSIM has SMS credit available.  
+
+
+## Modem is unable to perform Remote SIM Provisioning (RSP) e.g. download a profile  
+
+- Verify that the modem is listed in the [Modem Compatibility List](https://github.com/Infineon/optiga-connect-iot/wiki/Modem-compatibility-list). 
+
