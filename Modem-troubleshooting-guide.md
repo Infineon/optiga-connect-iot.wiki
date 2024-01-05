@@ -1,6 +1,15 @@
 ## Modem is unable to detect eSIM
+### Symptoms
+`Check whether the SIM is READY`  
+AT+CPIN?  
+&nbsp;&nbsp;&nbsp;&nbsp;+CME ERROR: 10  `SIM not inserted`    
 
-### Design-related
+`Read the ICCID of the active profile`  
+AT+ICCID  
+&nbsp;&nbsp;&nbsp;&nbsp;+CME ERROR: 13  `SIM failure`    
+
+
+### Design-related Causes
 1. Check the board schematics, in particular, the eSIM power supply and ISO7816 interface to the modem.  Refer to the **Design-in** chapter in the eSIM [Datasheet](https://www.infineon.com/cms/en/product/security-smart-card-solutions/optiga-embedded-security-solutions/optiga-connect/optiga-connect-iot/).
 
 2. Use the eSIM [CAD files](https://github.com/Infineon/optiga-connect-iot/tree/master/support/PCB-Design) in the PCB layout.
@@ -12,11 +21,11 @@
 4. Review the board schematics / PCB layout with the modem supplier and Infineon application engineer.
 
 
-### Board-related
+### Board-related Causes
 - If the eSIM is soldered to a SIM card slot as a prototype, verify that the eSIM pins are electrically-connected to the modem pins.
 
     
-### Configuration-related
+### Configuration-related Causes
 1. Read the modem documentation to see how to disable the SIM detection pin.  If the modem supports **SIM hot-swapping** feature, consider disabling the feature.  More info on [Modem SIM detection pin](https://github.com/Infineon/optiga-connect-iot/wiki/Modem-SIM-detection-pin).
 
 2. If the modem has support for more than 1 SIM, verify that the eSIM is the **active** SIM.  To specify the active SIM, a proprietary AT command may need to be sent.  Refer to the modem AT Command Guide.
