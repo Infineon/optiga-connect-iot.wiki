@@ -3,11 +3,14 @@
 ### Design-related
 - Check the board schematics, in particular, the eSIM power supply and ISO7816 interface to the modem.  Refer to the **Design-in** chapter in the eSIM [Datasheet](https://www.infineon.com/cms/en/product/security-smart-card-solutions/optiga-embedded-security-solutions/optiga-connect/optiga-connect-iot/).
 
-- Make use of the [CAD files](https://github.com/Infineon/optiga-connect-iot/tree/master/support/PCB-Design) for the eSIM layout in the board PCB.
+- Use the eSIM [CAD files](https://github.com/Infineon/optiga-connect-iot/tree/master/support/PCB-Design) in the PCB layout.
 
 - Verify that the modem SIM_VCC pin can deliver sufficient power to the eSIM and other components on the ISO7816 lines.  Consider that:
     - An eSIM may require a higher current than a classic SIM card.  Refer to the **Electrical Characteristics** chapter in the eSIM [Datasheet](https://www.infineon.com/cms/en/product/security-smart-card-solutions/optiga-embedded-security-solutions/optiga-connect/optiga-connect-iot/).
     - Since an eSIM is non-detachable, components for ESD protection (resistors, diodes, [eClamps](https://www.semtech.com/products/circuit-protection/esd-emi-filter-devices/eclamp2455k)) may be unnecessary.
+
+- Review the board schematics / PCB layout with the modem supplier and Infineon application engineer.
+
 
 ### Board-related
 - If the eSIM is soldered to a SIM card slot as a prototype, verify that the eSIM pins are electrically-connected to the modem pins.
@@ -18,7 +21,7 @@
 
 - If the modem has support for more than 1 SIM, verify that the eSIM is the **active** SIM.  To specify the active SIM, a proprietary AT command may need to be sent.  Refer to the modem AT Command Guide.
 
-- If the modem already has an integrated SIM, verify that the eSIM is not assigned to the same 'slot' as the integrated SIM.
+- If the modem has an integrated SIM, verify that the eSIM is not assigned to the same 'slot' as the integrated SIM.
 
 
 ## Modem is unable to attach to the network
@@ -33,7 +36,7 @@
 
 - Verify that the application has set the APN **move.dataxs.mobi** using **AT+CGDCONT** command.  
 
-- If your application requires IPv6, contact your TATA representative for support.
+- If your application requires IPv6, contact your TATA representative to get the IPv6 package.  
 
 
 ## Modem is unable to send and receive SMS
