@@ -7,7 +7,7 @@
 
 3. Verify that the modem SIM_VCC pin can deliver sufficient power to the eSIM and other components on the ISO7816 lines.  Consider that:
     - An eSIM may require a higher current than a classic SIM card.  Refer to the **Electrical Characteristics** chapter in the eSIM [Datasheet](https://www.infineon.com/cms/en/product/security-smart-card-solutions/optiga-embedded-security-solutions/optiga-connect/optiga-connect-iot/).
-    - Since an eSIM is non-detachable, components for ESD protection (resistors, diodes, [eClamps](https://www.semtech.com/products/circuit-protection/esd-emi-filter-devices/eclamp2455k)) may be unnecessary.
+    - Since an eSIM is non-detachable, components for ESD protection (resistors, diodes, [eClamps](https://www.semtech.com/products/circuit-protection/esd-emi-filter-devices/eclamp2455k)) may be unnecessary. Their removal will reduce current consumption and save cost.  
 
 4. Review the board schematics / PCB layout with the modem supplier and Infineon application engineer.
 
