@@ -17,7 +17,7 @@
 
     
 ### Configuration-related
-- Read the modem documentation to see how to disable the SIM detection pin.  If the modem supports **SIM hot-swapping** feature, consider disabling the feature.  More on this [topic](https://github.com/Infineon/optiga-connect-iot/wiki/Modem-SIM-detection-pin).
+- Read the modem documentation to see how to disable the SIM detection pin.  If the modem supports **SIM hot-swapping** feature, consider disabling the feature.  More info on [Modem SIM detection pin](https://github.com/Infineon/optiga-connect-iot/wiki/Modem-SIM-detection-pin).
 
 - If the modem has support for more than 1 SIM, verify that the eSIM is the **active** SIM.  To specify the active SIM, a proprietary AT command may need to be sent.  Refer to the modem AT Command Guide.
 
@@ -34,7 +34,7 @@
 - Verify that the eSIM has data credit available.  
 ![image](https://github.com/Infineon/optiga-connect-iot/assets/153075140/8b49ecf9-185b-41a5-94b2-d5a7dcffa7f7)
 
-- Verify that the application has set the APN **move.dataxs.mobi** using **AT+CGDCONT** command.  
+- Verify that the application has set the APN **move.dataxs.mobi** using **AT+CGDCONT** command.  More info on [Modem configuration steps](https://github.com/Infineon/optiga-connect-iot/wiki/Modem-configuration-steps).
 
 - If your application requires IPv6, contact your TATA representative to get the IPv6 package.  
 
