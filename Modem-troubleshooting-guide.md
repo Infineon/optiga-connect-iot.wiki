@@ -1,15 +1,13 @@
 ## Modem is unable to detect eSIM
 
 ### Design related
-- verify PCB schematics against datasheet / reference design circuit
-    <link to product web page where datasheet is kept>
+- Check the board schematics, in particular, the eSIM power supply and interface to the modem.  Refer to Chapter 3 in the eSIM [Datasheet](https://www.infineon.com/cms/en/product/security-smart-card-solutions/optiga-embedded-security-solutions/optiga-connect/optiga-connect-iot/).
 
-- verify PCB layout against CAD footprint files
-    < link to CAD files>
+- Make use of the [CAD files](https://github.com/Infineon/optiga-connect-iot/tree/master/support/PCB-Design) for the eSIM layout in the board PCB.
 
-- verify that the modem can deliver sufficient power to the eSIM via the SIM_VCC pin
-    - eSIM may consume higher current than a classic SIM card
-    - Since an eSIM is non-removable, consider removal of ESD protection diodes and eClamp IC for eSIM.
+- Verify that the modem SIM_VCC pin can deliver sufficient power to the eSIM and other components on the ISO7816 lines.  Consider that:
+    - An eSIM may require a higher current than a classic SIM card.  Refer to Chapter 4 in the eSIM [Datasheet](https://www.infineon.com/cms/en/product/security-smart-card-solutions/optiga-embedded-security-solutions/optiga-connect/optiga-connect-iot/).
+    - Since an eSIM is non-detachable, components for ESD protection (diodes, eClamp IC) may be unnecessary.
 
 ### Board related
 - if eSIM is soldered to a SIM card slot, verify that the eSIM pins are electrically connected to the modem pins
