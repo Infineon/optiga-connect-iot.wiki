@@ -137,10 +137,12 @@ AT+CMSS=1  `send message from storage, specify 1 as the message index`
 ### Symptoms
 - Downloading a profile or switching profiles failed on [TATA MOVE](https://portal.move.tatacommunications.com/)  
 
-### Modem-related causes
+### Modem Firmware-related causes
 1. Check whether the modem is listed in the [Modem Compatibility List](https://github.com/Infineon/optiga-connect-iot/wiki/Modem-compatibility-list).
 
 2. If the modem is not listed, contact Infineon Technical Support or an Infineon distributor.
 
 3. To learn more about modem requirements to support RSP, refer to the **System Integration** chapter in the eSIM [Datasheet](https://www.infineon.com/cms/en/product/security-smart-card-solutions/optiga-embedded-security-solutions/optiga-connect/optiga-connect-iot/).
 
+4. Contact the modem supplier to see if a new firmware is available.
+ 
