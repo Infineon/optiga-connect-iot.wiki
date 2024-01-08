@@ -1,4 +1,4 @@
-## Modem is unable to detect eSIM
+## Issue 1: Modem is unable to detect eSIM
 ### Symptoms
 1. Check whether the SIM is READY  
 `If the modem is unable to detect eSIM`  
@@ -40,9 +40,9 @@ AT+ICCID
 2. If the modem has support for more than 1 SIM, verify that the eSIM is the **active** SIM.  To specify the active SIM, a proprietary AT command may need to be sent.  Refer to the modem AT Command Guide.
 
 3. If the modem has an integrated SIM, verify that the eSIM is not assigned to the same 'slot' as the integrated SIM.
+<br><br>
 
-
-## Modem is unable to attach to the network
+## Issue 2: Modem is unable to attach to the network
 
 ### Symptoms
 1. Read the IP address of PDP context 1  
@@ -64,10 +64,10 @@ AT+COPS?
 &nbsp;&nbsp;&nbsp;&nbsp;OK  
 
 3. Consume some data e.g. ping Google  
-`If the modem is unable to ping (e.g. Quectel modem)`  
+`If the modem (e.g. Quectel) is unable to ping`  
 AT+QPING=1,"google.com",5,3  
 &nbsp;&nbsp;&nbsp;&nbsp;+QPING: 5xx  `Error code 5xx`  <br><br>
-`If the modem is able to ping (e.g. Quectel modem)`  
+`If the modem is able to ping`  
 AT+QPING=1,"google.com",5,3  
 &nbsp;&nbsp;&nbsp;&nbsp;+QPING: 0,"142.250.194.238",32,104,255    
 &nbsp;&nbsp;&nbsp;&nbsp;+QPING: 0,"142.250.194.238",32,109,255    
@@ -90,9 +90,9 @@ AT+QPING=1,"google.com",5,3
 ### Configuration-related causes
 
 - Verify that the application has set the APN **move.dataxs.mobi** using **AT+CGDCONT** command.  More info on [Modem configuration steps](https://github.com/Infineon/optiga-connect-iot/wiki/Modem-configuration-steps).
+<br><br>
 
-
-## Modem is unable to send and receive SMS
+## Issue 3: Modem is unable to send and receive SMS
 
 ### Symptoms
 1. Register to the cellular network (Voice & SMS)  
@@ -116,24 +116,24 @@ AT+CSMP=17,167,0,16
 &nbsp;&nbsp;&nbsp;&nbsp;OK  <br><br>
 AT+CMGW="+6587654321"  
 &nbsp;&nbsp;&nbsp;&nbsp;> hello world  `terminated by Ctrl+Z`  
-&nbsp;&nbsp;&nbsp;&nbsp;+CMGW: 1  `1 : messge index`
+&nbsp;&nbsp;&nbsp;&nbsp;+CMGW: 1  `1 : messge index`  
 &nbsp;&nbsp;&nbsp;&nbsp;OK  <br><br>
 `If the modem is unable to send SMS`  
 AT+CMSS=1  `specify 1 as the message index`  
 &nbsp;&nbsp;&nbsp;&nbsp;+CMS ERROR: unknown error  <br><br>
 `If the modem is able to send SMS`  
 AT+CMSS=1  
-&nbsp;&nbsp;&nbsp;&nbsp;+CMSS: 10  `10 : number of characters sent`  
+&nbsp;&nbsp;&nbsp;&nbsp;+CMSS: 10  `10 : number of characters sent; SMS received by recipient`  
 &nbsp;&nbsp;&nbsp;&nbsp;OK  
 
 
 ### Account-related causes
 1. Contact your TATA representative for the SMS-add on package.  
 
-2. Verify that the eSIM has SMS credit available.  
+2. Verify that the eSIM has SMS credit available.
+<br><br>
 
-
-## Modem is unable to perform Remote SIM Provisioning (RSP) e.g. download a profile  
+## Issue 4: Modem is unable to perform Remote SIM Provisioning (RSP) e.g. download a profile  
 
 1. Check whether the modem is listed in the [Modem Compatibility List](https://github.com/Infineon/optiga-connect-iot/wiki/Modem-compatibility-list).
 
