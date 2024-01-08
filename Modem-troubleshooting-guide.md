@@ -133,8 +133,11 @@ AT+CMSS=1  `send message from storage, specify 1 as the message index`
 2. Verify that the eSIM has SMS credit available.
 <br><br>
 
-## Issue 4: Modem is unable to perform Remote SIM Provisioning (RSP) e.g. download a profile  
+## Issue 4: Modem is unable to perform Remote SIM Provisioning (RSP)  
+### Symptoms
+- Downloading a profile or switching profiles failed on [TATA MOVE](https://portal.move.tatacommunications.com/)  
 
+### Modem-related causes
 1. Check whether the modem is listed in the [Modem Compatibility List](https://github.com/Infineon/optiga-connect-iot/wiki/Modem-compatibility-list).
 
 2. If the modem is not listed, contact Infineon Technical Support or an Infineon distributor.
