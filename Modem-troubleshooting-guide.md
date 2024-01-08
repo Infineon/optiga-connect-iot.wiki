@@ -105,25 +105,25 @@ AT+CREG?
 &nbsp;&nbsp;&nbsp;&nbsp;OK  
 
 2. Send an SMS to a mobile number  
-AT+CMEE=2  
+AT+CMEE=2  `2: enable result code and use verbose values`  
 &nbsp;&nbsp;&nbsp;&nbsp;OK  <br><br>
-AT+CMGF=1  
+AT+CMGF=1  `1: set message format to text mode`  
 &nbsp;&nbsp;&nbsp;&nbsp;OK  <br><br>
-AT+CSMP?  
+AT+CSMP?  `read SMS text mode parameters`   
 &nbsp;&nbsp;&nbsp;&nbsp;+CSMP: 17,255,0,0  
 &nbsp;&nbsp;&nbsp;&nbsp;OK  <br><br>
-AT+CSMP=17,167,0,16  
+AT+CSMP=17,167,0,16  `set SMS text mode parameters`  
 &nbsp;&nbsp;&nbsp;&nbsp;OK  <br><br>
-AT+CMGW="+6587654321"  
+AT+CMGW="+6587654321"  `write short message to memory`  
 &nbsp;&nbsp;&nbsp;&nbsp;> hello world  `terminated by Ctrl+Z`  
-&nbsp;&nbsp;&nbsp;&nbsp;+CMGW: 1  `1 : messge index`  
+&nbsp;&nbsp;&nbsp;&nbsp;+CMGW: 1  `1 : stored message index`  
 &nbsp;&nbsp;&nbsp;&nbsp;OK  <br><br>
 `If the modem is unable to send SMS`  
-AT+CMSS=1  `specify 1 as the message index`  
+AT+CMSS=1  `send message from storage, specify 1 as the message index`  
 &nbsp;&nbsp;&nbsp;&nbsp;+CMS ERROR: unknown error  <br><br>
 `If the modem is able to send SMS`  
-AT+CMSS=1  
-&nbsp;&nbsp;&nbsp;&nbsp;+CMSS: 10  `10 : number of characters sent; SMS received by recipient`  
+AT+CMSS=1  `send message from storage, specify 1 as the message index`  
+&nbsp;&nbsp;&nbsp;&nbsp;+CMSS: 10  `10 : message reference number; SMS received by recipient`  
 &nbsp;&nbsp;&nbsp;&nbsp;OK  
 
 
