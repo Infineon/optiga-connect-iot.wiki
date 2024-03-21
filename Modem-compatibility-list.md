@@ -31,6 +31,7 @@ Here's a list of modems we have successfully tested so far.
 | EC25EU      | 4G (Cat.4), 3G, 2G                | OC2321   | PASS         |
 | EC25EUX     | 4G (Cat.4), 3G, 2G                | OC2321   | PASS         |
 | EG21-G      | 4G (Cat.1), 3G, 2G                | OC2321, OC2322 | PASS   |
+| EG25-G      | 4G (Cat.4), 3G, 2G                | OC2321 | PASS   |
 | EG91-EX     | 4G (Cat.1), 3G, 2G                | OC2321, OC2322 | PASS   |
 | EM05-G      | 4G (Cat.4), 3G, 2G                | OC2321 | PASS           |
 
