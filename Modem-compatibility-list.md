@@ -6,6 +6,12 @@ This is why Infineon is permanently striving to close this gap by testing our eS
  
 Here's a list of modems we have successfully tested so far.
 
+## Cavli Wireless
+
+| Model        | RAT                             | DUT				  	             | Result         |
+| ------------------ | -------------------------- | ------------------------------ | -----------------|
+| CQS290 | 4G (Cat.4), 2G           | OC2321, OC2322  | PASS          |
+
 ## MobileTek
 
 | Model        | RAT                             | DUT				  	             | Result         |
